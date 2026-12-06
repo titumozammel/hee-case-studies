@@ -13,13 +13,13 @@
 
 ---
 
-Eight cases from the author’s practice: two transport operations and six at AKG. Read the case closest to your situation to see the problem, the response and where HEE’s reasoning appears. HEE was named afterward; these are author-reported accounts, not independently verified studies.
+Eight cases from the author’s practice: two transport operations and six at AKG. Each case presents a situation, the author’s response, the reported result and its limitations. HEE was named afterward; these are author-reported accounts, not independently verified studies.
 
-Each case has four parts: **Situation**, **What the author did and why**, **Reported result** (with what is not known), and **Where to recognize HEE**. For the definitions behind HEE’s questions, see the [HEE Core README](https://github.com/titumozammel/human-energy-economics). Not sure where to begin? [Find your situation](https://github.com/titumozammel/human-energy-economics#find-your-situation) lists six situations and the tool for each.
+Each case has four parts: **Situation**, **What the author did and why**, **Reported result** (with what is not known), and **Connections with HEE’s later questions**. For the definitions behind HEE’s questions, see the [HEE Core README](https://github.com/titumozammel/human-energy-economics). Not sure where to begin? [Find your situation](https://github.com/titumozammel/human-energy-economics#find-your-situation) lists six situations and the tool for each.
 
 > **Evidence note.** The author designed, carried out and assessed these changes, and also originated HEE. The cases are therefore not independent evidence and not controlled research; others must review any claim before it is treated as tested. **Not recorded** means this edition has no record of the item. **Unknown** means the missing information stops us from making a sound judgment. In line with AKG’s confidentiality policy, statistical data from AKG are not shared, so Cases 3 to 8 are qualitative. The few figures in Cases 1 and 2 come from the author’s published LinkedIn profile; their baselines, periods and measurement methods are Not recorded. Checking the AKG cases independently would need AKG’s permission. Cases 1 and 2 are not IT cases. Cases 3 to 8 come mostly from IT support at AKG. HEE’s questions are not limited to IT, but their usefulness in another department or operation must be assessed in context.
 
-## Choose a case
+## Cases by situation
 
 | If your situation looks like… | Case | What the author did | Reported result (author-reported) |
 |---|---|---|---|
@@ -91,7 +91,7 @@ In the author’s account, changing the question and improving the operating pro
 
 **Not known.** The baselines, periods and measurement methods of the figures are Not recorded, and nobody else has verified them. The new question, the new order of work, the health check, fuel control, the application and the dashboard worked together, so their effects cannot be separated. The size of the freed capacity is Not recorded. This record does not assess whether the extra trips were justified or whether future capacity is covered.
 
-### Where to recognize HEE
+### Connections with HEE’s later questions
 
 Context shaped the question. “Where are you?” collects a location and stops. “Why are you there?” collects reasons, and reasons point to causes you can change.
 
@@ -137,7 +137,7 @@ For the whole engagement, the author also reports that monthly revenue rose by 3
 
 **Not known.** No figures are recorded for the vehicles, the drivers changed, or the vehicles sold. The owner’s own reasons are not recorded. The 35% revenue figure is for the whole engagement, not for this change alone. Where any released capacity went is Not recorded. This record does not assess whether the decisions were justified or whether future capacity is covered.
 
-### Where to recognize HEE
+### Connections with HEE’s later questions
 
 Vehicle-wise profit and loss informs the inquiry but does not answer the Two Checks. *Justified?* Was the capacity spent warranted, considering purpose, necessity, proportionality and alternatives? *Covered?* Can credible expected usable capacity meet legitimate next-cycle demand? This record does not document those assessments for individual vehicles.
 
@@ -197,7 +197,7 @@ It changed the demand structure itself.
 
 **Not known.** Request counts are not quantified in this edition, and the size of the reduction is Not recorded. Other changes in the same continuing process, including the hardware changes in Case 5, may have contributed to later reductions. For Cases 3 and 5 together, the author reports that the capacity gained was used to meet continuing user growth (size Not recorded).
 
-### Where to recognize HEE
+### Connections with HEE’s later questions
 
 The case illustrates a central HEE principle:
 
@@ -247,7 +247,7 @@ The recurring human-mediated service chain was removed.
 
 **Not known.** The observation period and supporting records are Not recorded. Whether capacity was freed, and how it was used, is Unknown.
 
-### Where to recognize HEE
+### Connections with HEE’s later questions
 
 This case illustrates that organizational drain can arise from the **service structure surrounding a task**, rather than from the technical complexity of the task itself.
 
@@ -301,7 +301,7 @@ The intervention therefore changed the conditions generating the demand rather t
 
 **Not known.** The observation period and supporting records are Not recorded. The cost of replaced hardware, including the move to solid-state drives, is Not recorded, so no net gain is claimed. Several changes in the same continuing process, including the Case 3 wizard, the drive replacement, and the network change, may have contributed; their separate contributions are Not recorded. For Cases 3 and 5 together, the author reports that the capacity gained was used to meet continuing user growth (size Not recorded).
 
-### Where to recognize HEE
+### Connections with HEE’s later questions
 
 The case illustrates the movement:
 
@@ -370,7 +370,7 @@ CPU, RAM, and I/O utilization were brought below the applicable operating thresh
 
 **Not known.** The value of the operating threshold is Not recorded in this edition. Where any released capacity went is Unknown.
 
-### Where to recognize HEE
+### Connections with HEE’s later questions
 
 The significance of this case is not simply the speed improvement.
 
@@ -443,7 +443,7 @@ rather than:
 
 **Not known.** The vendor cost avoided and the internal time spent are Not recorded in this edition, so the size of the saving is Unknown. Where any released capacity went is Unknown.
 
-### Where to recognize HEE
+### Connections with HEE’s later questions
 
 This case became particularly important to the development of **Human Energy Enablement (HEEn)**.
 
@@ -501,7 +501,7 @@ The organization continued to satisfy legitimate requirements while reducing the
 
 **Not known.** No figures are recorded for the speed of fulfillment or the man-hours. Whether the expenditure was justified is Unknown unless assessed. Where any released capacity went is Unknown.
 
-### Where to recognize HEE
+### Connections with HEE’s later questions
 
 This case illustrates why **RETAIN** is an essential part of the 5R Cascade.
 
@@ -577,7 +577,7 @@ The appropriate claim is narrow. The cases illustrate how concepts that became p
 
 ---
 
-## Try it, test it, tell the author
+## An invitation to examine these observations
 
 Compare your own Time, Object, and Location with the case closest to your work before you borrow its lesson. HEE comes from practice. It is a way to organize your questions; it supports judgment based on evidence and does not replace it. Its broader claims about reliability, effectiveness and added value remain open to independent testing. The propositions the cases suggest, the research questions they raise and what would be needed to test them are in the [Research Notes](https://github.com/titumozammel/human-energy-economics/blob/HEAD/RESEARCH_NOTES.md#appendix-d--propositions-emerging-from-the-case-studies). This record is a companion to the [HEE Core README](https://github.com/titumozammel/human-energy-economics), which governs where the two differ. It is a practice record, not a framework.
 
